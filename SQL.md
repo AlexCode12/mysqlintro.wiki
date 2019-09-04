@@ -34,6 +34,11 @@ Twitter-kopia:
 
 Denna gjordes så här:
 
+Vi börjar med att skapa ett ID och en body, där bodyn innehåller en sträng på 140 tecken. Se kod:
+
     create table tweet (id int unsigned auto_increment, body varchar (140) not null, primary key(id)) engine=innodb;
+
+Därefter, skapade jag två timestamps. En som säger när tweeten skapades, och en när den uppdaterades. Se kod:
+
     alter table tweet add created at timestamp NULL, add updated_at timestamp NULL;
     alter table tweet add author varchar(100) not null;
