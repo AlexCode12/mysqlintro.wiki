@@ -41,4 +41,7 @@ Vi börjar med att skapa ett ID och en body, där bodyn innehåller en sträng p
 Därefter, skapade jag två timestamps. En som säger när tweeten skapades, och en när den uppdaterades. Se kod:
 
     alter table tweet add created at timestamp NULL, add updated_at timestamp NULL;
+
+Sedan måste det vara en som har skrivit tweeten, så vi lägger till en Author. 
+
     alter table tweet add author varchar(100) not null;
