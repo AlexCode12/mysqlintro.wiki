@@ -1,4 +1,7 @@
 # Kommandon
+Kom ihåg att starta upp/om servicen med detta:
+
+    sudo service mysql restart
 
 ## Skapa en ny user: 
 
