@@ -21,7 +21,7 @@ För att göra en ny table, gör så här:
      alter table TABLENAME add FIELDNAME varchar(255) not null;
      describe TABLENAME;
 
-Frågor:
+## Frågor:
 
     use database
     crate database / table NAME
@@ -30,7 +30,7 @@ Frågor:
     insert into TABLENAME (fält) values (värden)
     select fält (*) from TABLENAME;
 
-Twitter-kopia:
+## Twitter-kopia:
 
 Denna gjordes så här:
 
