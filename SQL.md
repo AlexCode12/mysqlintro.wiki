@@ -18,7 +18,7 @@ Databas -> Tables -> Data strukturerat i Columns och Rows.
 För att göra en ny table, gör så här:
      
      create table TABLENAME (id int unsigned auto_increment, primary key (id)) engine=innodb;
-     alter table TABLENAME add body varchar(255) not null;
+     alter table TABLENAME add FIELDNAME varchar(255) not null;
      describe TABLENAME;
 
 Frågor:
