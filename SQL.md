@@ -10,3 +10,7 @@ Kom ihåg att starta upp/om servicen med detta:
 ## Ny databas
 
     create database namn;
+
+I en databas är strukturen på detta vis:
+
+Databas -> Tables -> Data strukturerat i Columns och Rows. 
