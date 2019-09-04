@@ -20,3 +20,12 @@ För att göra en ny table, gör så här:
      create table TABLENAME (id int unsigned auto_increment, primary key (id)) engine=innodb;
      alter table TABLENAME add body varchar(255) not null;
      describe TABLENAME;
+
+Frågor:
+
+    use database
+    crate database / table
+    show database / table
+    describe table
+    insert into TABLENAME (fält) values (värden)
+    select fält (*) from TABLENAME;
