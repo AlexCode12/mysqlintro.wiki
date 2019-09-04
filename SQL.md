@@ -15,4 +15,4 @@ I en databas är strukturen på detta vis:
 
 Databas -> Tables -> Data strukturerat i Columns och Rows. 
 
-   id int unsigned auto_increment primary
+     id int unsigned auto_increment primary
