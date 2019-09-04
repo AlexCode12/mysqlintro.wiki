@@ -17,3 +17,5 @@ Databas -> Tables -> Data strukturerat i Columns och Rows.
 
      id int unsigned auto_increment primary
      create table test (id int unsigned auto_increment, primary key (id)) engine=innodb;
+     alter table test add body varchar(255) not null;
+     describe test;
