@@ -35,3 +35,5 @@ Twitter-kopia:
 Denna gjordes så här:
 
     create table tweet (id int unsigned auto_increment, body varchar (140) not null, primary key(id)) engine=innodb;
+    alter table tweet add created at timestamp NULL, add updated_at timestamp NULL;
+    alter table tweet add author varchar(100) not null;
