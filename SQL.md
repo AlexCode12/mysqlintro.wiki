@@ -24,8 +24,14 @@ För att göra en ny table, gör så här:
 Frågor:
 
     use database
-    crate database / table
-    show database / table
+    crate database / table NAME
+    show database / table NAME
     describe table
     insert into TABLENAME (fält) values (värden)
     select fält (*) from TABLENAME;
+
+Twitter-kopia:
+
+Denna gjordes så här:
+
+    create table tweet (id int unsigned auto_increment, body varchar (140) not null, primary key(id)) engine=innodb;
