@@ -15,7 +15,8 @@ I en databas är strukturen på detta vis:
 
 Databas -> Tables -> Data strukturerat i Columns och Rows. 
 
-     id int unsigned auto_increment primary
+För att göra en ny table, gör så här:
+     
      create table test (id int unsigned auto_increment, primary key (id)) engine=innodb;
      alter table test add body varchar(255) not null;
      describe test;
