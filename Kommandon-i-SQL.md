@@ -1,5 +1,9 @@
 Följande är kommandon som används i mySQL.
 
+För att skapa en tabell, kör följande kommando:
+
+    create table TABLENAME (id int unsigned auto_increment, primary_key (id)) engine=innodb;
+
 
     alter table TABLENAME add/drop column
 
@@ -15,9 +19,7 @@ Följande är kommandon som används i mySQL.
 
     update
 
-För att skapa en tabell, kör följande kommando:
 
-    create table TABLENAME (id int unsigned auto_increment, primary_key (id)) engine=innodb;
 
 
     use DATABASENAME;
