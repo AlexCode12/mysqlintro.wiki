@@ -12,10 +12,11 @@ För att visa all information som finns i tabellen, kör detta;
 
     select * from TABLENAME;
 
+För att lägga till något i tabellen, kör detta:
 
     insert into TABLENAME (kolumn) values (value);
 
-
+För att visa strukturen på tabellen, kör följande kommando:
     describe TABLENAME; 
 
 
@@ -26,4 +27,4 @@ För att visa all information som finns i tabellen, kör detta;
 
     use DATABASENAME;
     show DATABASENAME;
-    
+    .
