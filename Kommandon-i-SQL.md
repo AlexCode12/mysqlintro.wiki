@@ -37,4 +37,3 @@ För att skapa en ny databas, kör detta:
 
     create database DATABASENAME;
 
-    .
