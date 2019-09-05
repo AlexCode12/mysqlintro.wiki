@@ -17,6 +17,7 @@ För att lägga till något i tabellen, kör detta:
     insert into TABLENAME (kolumn) values (value);
 
 För att visa strukturen på tabellen, kör följande kommando:
+
     describe TABLENAME; 
 
 
